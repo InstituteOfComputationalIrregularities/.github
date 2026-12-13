@@ -16,6 +16,7 @@ An empirical research programme investigating performance, energy efficiency, nu
 Record hardware and software configurations, workload parameters, measurement uncertainty and environmental conditions. Use repeated trials, reference solutions, appropriate baselines and transparent statistical analysis. Distinguish measured results from estimates and account for architecture, compiler and software differences. Report negative results and limitations.
 
 ## Initial workstreams
+- [Project PARASITE](../projects/PARASITE.md) investigates whether counting remote energy use changes the efficiency rankings of AI inference systems.
 - [Project NECROMANCER](https://github.com/InstituteOfComputationalIrregularities/project-necromancer): hardware longevity and obsolescence.
 - Distributed computing: scaling, communication overhead and heterogeneous scheduling.
 - Numerical reproducibility: accuracy and stability across architectures.

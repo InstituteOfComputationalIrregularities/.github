@@ -92,6 +92,22 @@ The physical security of an enterprise computing system increases in proportion 
 
 *The Institute classifies both security laws as satire. Neither constitutes a security assessment.*
 
+## Thirteenth Law — Conservation of Academic Labour
+
+Computational work can neither be created nor destroyed. It can, however, be delegated to someone else while retaining full academic recognition.
+
+*Appointment record.* Professor Ron achieved tenure without POST.
+
+## Fourteenth Law — Outsourced Sustainability
+
+Any computational system can achieve zero local energy consumption by transferring its entire workload beyond the boundaries of the sustainability assessment.
+
+## Fifteenth Law — Relativity of Environmental Responsibility
+
+The environmental impact of any computational process approaches zero as the accounting boundary approaches the power socket of somebody else.
+
+*Research referral.* [PROJECT PARASITE](PARASITE.md) will investigate how much depends on whose socket we measure.
+
 ## The Grand Unified Law of Ron
 
 > **Anything that can go wrong will require an adapter, generate documentation, exceed the budget and somehow become a research project.**
