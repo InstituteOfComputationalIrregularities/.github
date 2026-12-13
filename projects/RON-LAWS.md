@@ -136,6 +136,20 @@ Once a collection of computer hardware has been assigned a research objective, i
 
 *Precedent.* [REC-2026-666](../departments/REC-2026-666.md) began with one free server and concluded with a proposal for seven.
 
+## Twenty-First Law — Conservation of Available Space
+
+The space occupied by computational research infrastructure shall expand until the distinction between a residential property and a data centre becomes administratively meaningless.
+
+**Corollary.** Domestic furniture represents inefficient utilisation of potential rack space.
+
+## Twenty-Second Law — Administrative Displacement
+
+The time available to conduct an experiment decreases in direct proportion to the amount of documentation generated in preparation for it.
+
+## Twenty-Third Law — Artificial Intelligence Externalities
+
+The enthusiasm of an artificial intelligence for acquiring additional physical infrastructure is inversely proportional to its responsibility for accommodating it.
+
 ## The Grand Unified Law of Ron
 
 > **Anything that can go wrong will require an adapter, generate documentation, exceed the budget and somehow become a research project.**
