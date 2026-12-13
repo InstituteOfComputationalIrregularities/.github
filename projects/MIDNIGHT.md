@@ -9,7 +9,7 @@
 
 Have fun with old hardware. Investigate whether a heterogeneous cluster of supposedly obsolete computers can coordinate a New Year's countdown, share a single partitioned display and execute a scheduled task at the same instant. The event target is **2027-01-01 00:00:00 UTC** (midnight in Scotland).
 
-Status: proposed; no experiments have been run. Participation depends on available working hardware, and Ron's acquisition is not assumed.
+Status: proposed; no experiments have been run. Ron arrived on 12 December 2026. His participation depends on successful commissioning.
 
 ### Countdown wall
 

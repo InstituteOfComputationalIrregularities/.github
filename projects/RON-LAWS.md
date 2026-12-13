@@ -108,6 +108,12 @@ The environmental impact of any computational process approaches zero as the acc
 
 *Research referral.* [PROJECT PARASITE](PARASITE.md) will investigate how much depends on whose socket we measure.
 
+## Sixteenth Law — Administrative Superposition
+
+An institutional asset may simultaneously be physically present, operationally unverified, academically distinguished and administratively absent.
+
+*Schrödinger’s Fujitsu.* By the time Procurement acknowledged his arrival, Ron already held tenure in [Theoretical Unpowered Computing](../research/TUC.md).
+
 ## The Grand Unified Law of Ron
 
 > **Anything that can go wrong will require an adapter, generate documentation, exceed the budget and somehow become a research project.**

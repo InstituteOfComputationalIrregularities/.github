@@ -8,7 +8,7 @@
 
 ## Whose socket are we measuring?
 
-Professor Ron received academic credit for [sixteen laws](RON-LAWS.md) while other computers did the work. A meter beside Ron would have recorded none of that electricity.
+Professor Ron received academic credit for [seventeen laws](RON-LAWS.md) while other computers did the work. A meter beside Ron would have recorded none of that electricity.
 
 Does the ranking of AI inference systems change when we count the energy used beyond the user’s device? We predict that at least one pair of systems will reverse order between B0 and B2 for the same workload. We will report unchanged rankings and inconclusive comparisons too.
 

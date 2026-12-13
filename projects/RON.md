@@ -1,6 +1,6 @@
 # RON — Resource Orchestration Node
 
-**Institute of Computational Irregularities™** · Server appointment pending acquisition
+**Institute of Computational Irregularities™** · Tenured Professor of [Theoretical Unpowered Computing](../research/TUC.md)
 
 > *Always ready to serve.*
 
@@ -8,11 +8,27 @@ Known to colleagues as **Ron Jeremy**, Ron is the server that keeps on giving. H
 
 [Read Ron’s Laws of Computational Irregularity™](RON-LAWS.md)
 
+## Hardware and commissioning
+
+Ron arrived on **12 December 2026** at a cost of **£0**. He remains unplugged and awaits commissioning. His first power-on self-test (POST) at the Institute is pending.
+
+| Item | Recorded specification |
+|---|---|
+| Server | Fujitsu PRIMERGY RX200 S7 |
+| Model number | RX200H1-D3032 |
+| Processors | Two Intel Xeons |
+| Power supply | 450 W rating |
+| Mass | Approximately 20 kg |
+
+## Academic appointment
+
+Professor Ron holds tenure and leads [PROJECT PARASITE](PARASITE.md), an investigation into whose electricity gets counted when computation moves elsewhere. His colleagues have agreed to operate the equipment.
+
 ## Terms of appointment
 
 | Requirement | Institute specification |
 |---|---|
-| Availability | 24/7, subject to the arrival of the server |
+| Availability | 24/7 target, subject to successful commissioning |
 | Specialisation | Sustained performance under heavy loads |
 | Scalability | Expandable |
 | Cooling | Essential |
@@ -31,4 +47,4 @@ At midnight in Scotland on 1 January 2027, Ron has one line.
 
 ## Performance record
 
-No hardware has been confirmed and no benchmarks have been run. The Institute will publish measured response times, concurrent client counts and error rates when available. Until then, all claims of stamina are departmental folklore.
+No benchmarks have been run at the Institute. The Institute will publish measured response times, concurrent client counts and error rates when available. Until then, all claims of stamina are departmental folklore.
