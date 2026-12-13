@@ -24,7 +24,7 @@ One screen, six independent logical display partitions. A browser on a display h
 | Area 51 | Legacy compute node |
 | Operation Storm | Additional heterogeneous node |
 | Plankton | Management / optional lightweight timing participant |
-| Ron | Coordinator and display host, if available |
+| [Ron — Resource Orchestration Node](RON.md) | Coordinator and display host, if available |
 
 ### Method A — Centralised countdown
 
