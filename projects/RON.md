@@ -6,6 +6,8 @@
 
 Known to colleagues as **Ron Jeremy**, Ron is the server that keeps on giving. His job is to service multiple clients simultaneously and ensure that nobody leaves without a satisfactory response.
 
+[Read Ron’s Laws of Computational Irregularity™](RON-LAWS.md)
+
 ## Terms of appointment
 
 | Requirement | Institute specification |
