@@ -114,6 +114,14 @@ An institutional asset may simultaneously be physically present, operationally u
 
 *Schrödinger’s Fujitsu.* By the time Procurement acknowledged his arrival, Ron already held tenure in [Theoretical Unpowered Computing](../research/TUC.md).
 
+## Seventeenth Law — Preservation of Theoretical Potential
+
+A computer’s theoretical capabilities remain unlimited until somebody attempts to use it.
+
+**Corollary.** Every benchmark represents a potential reduction in institutional optimism.
+
+The [Ethics Committee](../departments/ethics.md) has opened a case concerning the proposed application of electricity to Professor Ron.
+
 ## The Grand Unified Law of Ron
 
 > **Anything that can go wrong will require an adapter, generate documentation, exceed the budget and somehow become a research project.**

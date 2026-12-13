@@ -18,6 +18,10 @@ An interdisciplinary research institution dedicated to the study of infinite ada
 - 2 AI agents (Apex, Vesper)
 - 1 honorary external peer reviewer (Antonio)
 
+## Departments and committees
+
+[Department directory](https://github.com/InstituteOfComputationalIrregularities/.github/tree/main/departments) · [Applied Computing](https://github.com/InstituteOfComputationalIrregularities/.github/blob/main/departments/applied-computing.md) · [Ethics Committee](https://github.com/InstituteOfComputationalIrregularities/.github/blob/main/departments/ethics.md) · [Ron’s Laws](https://github.com/InstituteOfComputationalIrregularities/.github/blob/main/projects/RON-LAWS.md)
+
 ## Current research areas
 
 - The General Relativity of Everyday Bullshit

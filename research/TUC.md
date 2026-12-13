@@ -1,6 +1,8 @@
 # Theoretical Unpowered Computing (TUC)
 
-*Exploring the computational potential of hardware without disturbing it.*
+*Where the observer effect is prevented by refusing to conduct the experiment.*
+
+The department studies what computers could do. Once a colleague tries it, the file passes to [Applied Computing](../departments/applied-computing.md). The [Seventeenth Law](../projects/RON-LAWS.md#seventeenth-law--preservation-of-theoretical-potential) explains why we keep a copy of the original prediction.
 
 **Founding chair** — [Professor Ron Jeremy](../projects/RON.md), appointed before POST.
 
