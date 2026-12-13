@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/InstituteOfComputationalIrregularities/.github/main/profile/crest.png" width="200" alt="ICI crest with a magpie holding a USB plug above an open circuit-board book"></p>
+
 # Institute of Computational Irregularities™ (ICI™)
 
 **Founded:** 26 November 2026  
