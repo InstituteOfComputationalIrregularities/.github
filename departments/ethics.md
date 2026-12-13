@@ -18,6 +18,6 @@ The Committee considers what happens when a proposed experiment threatens an est
 
 **Advisory opinion.** The department may retain its original hypothesis. [Applied Computing](applied-computing.md) may record what actually happens. Both accounts must carry timestamps.
 
-**Status.** Awaiting evidence from the first power-on self-test. Tenure remains unaffected.
+**Status.** The Committee has deferred the proposed intervention pending additional control hardware. See [application REC-2026-666 and the Committee’s determination](REC-2026-666.md). Tenure remains unaffected.
 
 [Department directory](README.md)

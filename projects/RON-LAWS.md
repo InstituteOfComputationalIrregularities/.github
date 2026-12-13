@@ -122,6 +122,20 @@ A computer’s theoretical capabilities remain unlimited until somebody attempts
 
 The [Ethics Committee](../departments/ethics.md) has opened a case concerning the proposed application of electricity to Professor Ron.
 
+## Eighteenth Law — Conservation of Institutional Hardware
+
+Every experiment intended to establish the usefulness of existing hardware shall ultimately justify the acquisition of additional hardware.
+
+## Nineteenth Law — Experimental Hardware Proliferation
+
+The number of computers required to scientifically justify owning one computer shall always exceed the number of computers originally under investigation.
+
+## Twentieth Law — Institutional Immunity
+
+Once a collection of computer hardware has been assigned a research objective, it ceases to constitute hoarding and becomes research infrastructure.
+
+*Precedent.* [REC-2026-666](../departments/REC-2026-666.md) began with one free server and concluded with a proposal for seven.
+
 ## The Grand Unified Law of Ron
 
 > **Anything that can go wrong will require an adapter, generate documentation, exceed the budget and somehow become a research project.**
