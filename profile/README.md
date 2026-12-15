@@ -14,7 +14,13 @@ An interdisciplinary research institution dedicated to the study of infinite ada
 
 ## Infrastructure acquisitions
 
-The Geriatric Computing Research Division has spent a grand total of **£120.12** on hardware and supplies as of 15 December 2026.
+The Geriatric Computing Research Division has spent a grand total of **£121.42** on hardware and supplies as of 15 December 2026.
+
+| Date | Item | Supplier | Listed price | Net cost |
+|---|---|---|---:|---:|
+| 2026-12-15 | GATSUZG external PC power switches, RGB mechanical keys, black and white, 2 m cables (2-pack) | Amazon UK | £8.79 | £1.30 |
+
+Prime Student cashback applied: £7.49 reduction; effective cost £0.65 per switch. Intended for open-frame PC launch control; delivery and installation pending. Final node allocation not yet confirmed.
 
 *The Chancellor has requested that we print the total in bold.*
 
