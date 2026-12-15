@@ -150,6 +150,14 @@ The time available to conduct an experiment decreases in direct proportion to th
 
 The enthusiasm of an artificial intelligence for acquiring additional physical infrastructure is inversely proportional to its responsibility for accommodating it.
 
+*Number 24 is reserved pending publication.*
+
+## Twenty-Fifth Law — Economies of Excess
+
+When purchasing four times the required capacity costs approximately the same as purchasing the required capacity, restraint constitutes financial mismanagement.
+
+*Ruling.* The Chancellor is hereby acquitted of all procurement irregularities.
+
 ## The Grand Unified Law of Ron
 
 > **Anything that can go wrong will require an adapter, generate documentation, exceed the budget and somehow become a research project.**
