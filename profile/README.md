@@ -14,7 +14,7 @@ An interdisciplinary research institution dedicated to the study of infinite ada
 
 ## Infrastructure acquisitions
 
-The Geriatric Computing Research Division has spent a grand total of **£90.17** on hardware and supplies as of 14 December 2026.
+The Geriatric Computing Research Division has spent a grand total of **£120.12** on hardware and supplies as of 15 December 2026.
 
 *The Chancellor has requested that we print the total in bold.*
 
